@@ -1,0 +1,16 @@
+body { background: #f9f7f0; color: #26374b; }
+.nav-recanto, .footer-recanto { background: #203d62; color: white; }
+.footer-link { color: white; }
+.intro h1 { font-weight: bold; }
+.hero-img { height: 440px; object-fit: cover; }
+.carousel-caption { background: rgba(0,0,0,.65); border-radius: 8px; padding: 12px; }
+.card-photo { height: 200px; object-fit: cover; }
+.section-heading { margin-bottom: 25px; }
+.eyebrow { color: #946412; font-weight: bold; }
+.badge-faith { background: #385b8a; }
+.badge-kids { background: #96640d; }
+.badge-family { background: #376c4d; }
+.highlight-band { background: #e8edf4; }
+.message-box { background: #fff2cc; }
+.message-icon { font-size: 36px; }
+@media (max-width: 600px) { .hero-img { height: 300px; } .carousel-caption h2 { font-size: 19px; } .carousel-caption p { font-size: 13px; } }

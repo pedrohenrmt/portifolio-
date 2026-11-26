@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio acadêmico de Pedro Henrique, estudante de ADS.">
+    <title>Pedro Henrique | Portfólio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+    <nav class="container menu">
+        <a class="logo" href="#inicio">PH<span>.</span></a>
+        <button id="botao-menu" aria-controls="links" aria-expanded="false">Menu ☰</button>
+        <div id="links">
+            <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#hobbies">Hobbies</a><a href="#contato">Contato</a>
+        </div>
+    </nav>
+</header>
+<main>
+    <section id="inicio" class="container inicio">
+        <div>
+            <p class="etiqueta">BRASÍLIA, DF / BRASIL</p>
+            <p class="apresentacao">Olá, eu sou</p>
+            <h1>Pedro<br>Henrique<span>.</span></h1>
+            <p class="subtitulo">Estudante de ADS. Curioso por tecnologia e pelo mundo.</p>
+            <p class="intro">Entre linhas de código e novos caminhos, sigo aprendendo, criando e buscando novas experiências.</p>
+            <a class="botao" href="#projetos">Explorar projetos ↓</a>
+        </div>
+        <figure class="foto"><img src="imagens/perfil.jpg" alt="Pedro Henrique sentado em um ambiente com plantas"><figcaption>01 / Um pouco de quem eu sou</figcaption></figure>
+    </section>
+    <section id="sobre" class="faixa">
+        <div class="container duas-colunas">
+            <div><p class="etiqueta">01 / SOBRE MIM</p><h2>Em constante<br>evolução.</h2></div>
+            <div><p>Sou estudante de Análise e Desenvolvimento de Sistemas e atualmente estou construindo minha base na área de tecnologia. Gosto de aprender na prática e entender como as coisas funcionam.</p><p>Conciliar trabalho e faculdade faz parte da minha rotina. Busco desenvolver minhas habilidades, conquistar minha independência e aproveitar as oportunidades que aparecem pelo caminho.</p><h3>O que venho aprendendo</h3><div class="tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>C</span><span>Python</span><span>Figma</span></div></div>
+        </div>
+    </section>
+    <section id="projetos" class="container secao">
+        <p class="etiqueta">02 / NA PRÁTICA</p><h2>Meus projetos</h2><p>Alguns trabalhos que fazem parte da minha jornada na faculdade.</p>
+        <div class="filtros"><button class="filtro ativo" data-tipo="todos" aria-pressed="true">Todos</button><button class="filtro" data-tipo="web" aria-pressed="false">Web</button><button class="filtro" data-tipo="c" aria-pressed="false">Linguagem C</button></div>
+        <div class="grade">
+            <article class="projeto" data-categoria="web"><div class="capa culinaria"><span>01 / WEB</span><strong>Culine<br>Brasil.</strong><small>Uma viagem pelos sabores do país</small></div><div class="descricao"><h3>Culine Brasil</h3><p>Site sobre a culinária e as tradições das cinco regiões brasileiras.</p><a href="projetos/culine/index.html">Abrir projeto ↗</a></div></article>
+            <article class="projeto" data-categoria="web"><div class="capa recanto"><span>02 / WEB</span><strong>Fé, infância<br>e esperança.</strong><small>Especial de 12 de outubro</small></div><div class="descricao"><h3>Nossa Senhora e os Pequenos</h3><p>Página temática com carrossel, pesquisa e conteúdo interativo.</p><a href="projetos/recanto/index.html">Abrir projeto ↗</a></div></article>
+            <article class="projeto" data-categoria="c"><div class="capa codigo"><span>03 / C</span><strong>[ A ] × [ B ]</strong><small>Algoritmos e lógica de programação</small></div><div class="descricao"><h3>Sistema de matrizes</h3><p>Aplicação em C para cadastrar matrizes e realizar operações matemáticas.</p><a href="https://github.com/pedrohenrmt/desenvolvimento-de-algoritmo-e-pensamento-computacional" target="_blank" rel="noopener">Ver código no GitHub ↗</a></div></article>
+            <article class="projeto" data-categoria="c"><div class="capa codigo dois"><span>04 / C</span><strong>printf( );</strong><small>Exercícios e desafios</small></div><div class="descricao"><h3>Algoritmos e pensamento computacional</h3><p>Repositório de exercícios, calculadoras e atividades de lógica.</p><a href="https://github.com/pedrohenrmt/desenvolvimento-de-algoritmo-e-pensamento-computacional" target="_blank" rel="noopener">Ver repositório ↗</a></div></article>
+        </div>
+    </section>
+    <section id="hobbies" class="faixa"><div class="container secao"><p class="etiqueta">03 / FORA DAS TELAS</p><h2>Além do código.</h2><p>Nem todo aprendizado acontece na frente de um computador.</p><div class="hobbies"><article><img src="imagens/motociclismo.jpg" alt="Passeio de motocicleta pela estrada" loading="lazy"><span>01 / ESTRADA</span><h3>Motociclismo</h3><p>Gosto da liberdade de pegar a estrada e conhecer novos lugares sobre duas rodas.</p></article><article><img src="imagens/aventura.jpg" alt="Aventura em uma caverna com equipamento de rapel" loading="lazy"><span>02 / NATUREZA</span><h3>Viagens e aventuras</h3><p>Trilhas, paisagens naturais e experiências diferentes são algumas das coisas que gosto de explorar.</p></article><article><img src="imagens/leitura.jpg" alt="Leitura do livro Hábitos Atômicos" loading="lazy"><span>03 / EVOLUÇÃO</span><h3>Desenvolvimento pessoal</h3><p>Leitura, disciplina e a vontade de melhorar um pouco a cada dia.</p></article></div></div></section>
+    <section id="contato" class="container secao contato"><p class="etiqueta">04 / CONEXÕES</p><h2>Vamos nos conectar?</h2><p>Conheça meus projetos e acompanhe minha trajetória.</p><a class="botao" href="https://github.com/pedrohenrmt" target="_blank" rel="noopener">GitHub ↗</a> <a class="botao secundario" href="https://www.linkedin.com/in/pedro-henrique-148a44281" target="_blank" rel="noopener">LinkedIn ↗</a></section>
+</main>
+<footer><div class="container rodape"><p>© 2026 Pedro Henrique · Portfólio acadêmico</p><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+</body>
+</html>

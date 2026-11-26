@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CULINE BRASA</title>
+    <link href="css/style.css" type="text/css" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">CULINE BRASIL</a>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#gallery">Regiões</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="hero"></section>
+
+        <section id="about">
+            <h1>A Culinária Brasileira</h1>
+
+            <p>
+                <span class="destaque">Sabores do Brasil: uma viagem pela culinária de cada região.</span>
+                A culinária brasileira é formada por uma grande variedade de sabores, ingredientes
+                e tradições. Cada região do país possui pratos típicos que representam sua cultura,
+                história e costumes.
+            </p>
+
+            <br>
+
+            <p>
+                Neste site, você vai conhecer um pouco da culinária das cinco regiões do Brasil:
+                Norte, Nordeste, Centro-Oeste, Sudeste e Sul. Descubra alguns dos pratos mais
+                conhecidos de cada região e conheça um pouco mais dos sabores do nosso país.
+            </p>
+        </section>
+
+
+        <section id="gallery">
+
+            <h1>Regiões e Sabores do Brasil</h1>
+
+
+            <div class="regiao">
+
+                <h2>Região Norte</h2>
+
+                <p>
+                    A culinária da região Norte possui forte influência indígena e utiliza muitos
+                    ingredientes encontrados na Amazônia. Peixes, mandioca, frutas e ervas são
+                    muito presentes nos pratos típicos da região.
+                </p>
+
+                <img src="img/1.jpg">
+                <img src="img/2.jpg">
+
+            </div>
+
+
+            <div class="regiao">
+
+                <h2>Região Nordeste</h2>
+
+                <p>
+                    A culinária nordestina é conhecida por seus sabores marcantes e pela grande
+                    variedade de ingredientes. Milho, mandioca, carne seca, frutos do mar e
+                    diferentes temperos fazem parte de muitos pratos tradicionais.
+                </p>
+
+                <img src="img/3.jpg">
+                <img src="img/4.jpg">
+
+            </div>
+
+
+            <div class="regiao">
+
+                <h2>Região Centro-Oeste</h2>
+
+                <p>
+                    A culinária do Centro-Oeste possui forte relação com a cultura do interior
+                    brasileiro. Carnes, peixes, milho, mandioca e frutos típicos do cerrado são
+                    utilizados em diversos pratos tradicionais.
+                </p>
+
+                <img src="img/5.jpg">
+                <img src="img/6.jpg">
+
+            </div>
+
+
+            <div class="regiao">
+
+                <h2>Região Sudeste</h2>
+
+                <p>
+                    A região Sudeste possui uma culinária bastante diversificada, resultado da
+                    mistura de diferentes culturas. Pratos com feijão, arroz, carnes, legumes,
+                    massas e diversos outros ingredientes fazem parte da gastronomia regional.
+                </p>
+
+                <img src="img/7.jpg">
+                <img src="img/8.jpg">
+
+            </div>
+
+
+            <div class="regiao">
+
+                <h2>Região Sul</h2>
+
+                <p>
+                    A culinária do Sul do Brasil recebeu influências de diferentes povos,
+                    principalmente europeus. Carnes, massas, queijos e bebidas tradicionais
+                    estão presentes em muitos pratos e costumes da região.
+                </p>
+
+                <img src="img/9.jpg">
+                <img src="img/10.jpg">
+
+            </div>
+
+        </section>
+
+
+        <section id="contact">
+
+            <h1>Entre em Contato</h1>
+
+            <form>
+
+                <label>Nome
+                    <input type="text" name="nome" placeholder="Digite o seu nome...">
+                </label>
+
+                <label>E-mail
+                    <input type="email" name="email" placeholder="Digite seu melhor email...">
+                </label>
+
+                <label>Mensagem
+                    <textarea name="mensagem" rows="5"></textarea>
+                </label>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 Todos os Direitos Reservados :: Desenvolvido por: 
+            <a href="mailto:guth.fonteles@cs.udf.edu.br">guth.fonteles@cs.udf.edu.br</a>
+            <a href="mailto:pmota@cs.udf.edu.br">pmota@cs.udf.edu.br</a>
+        </p>
+    </footer>
+
+</body>
+</html>

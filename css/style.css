@@ -1,0 +1,73 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #151b17; color: #f2f0e6; font-family: Arial, sans-serif; line-height: 1.65; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; }
+.container { width: 90%; max-width: 1050px; margin: auto; }
+header { border-bottom: 1px solid #394139; }
+.menu { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+.logo { font-size: 30px; font-weight: bold; letter-spacing: -2px; }
+.logo span, h1 span { color: #d5e79c; }
+#links { display: flex; gap: 25px; }
+#links a:hover, .rodape a:hover { color: #d5e79c; }
+#botao-menu { display: none; }
+.inicio { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: 65px; padding: 70px 0; }
+.etiqueta { color: #c7d998; font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+.apresentacao { margin: 28px 0 0; color: #c4c9bf; }
+h1 { font-size: clamp(56px, 8vw, 98px); line-height: .94; letter-spacing: -5px; margin: 10px 0 24px; }
+h2 { font-size: clamp(32px, 5vw, 52px); line-height: 1.1; letter-spacing: -2px; margin: 12px 0 20px; }
+h3 { line-height: 1.3; }
+p { color: #c4c9bf; }
+.subtitulo { color: #f2f0e6; font-size: 21px; max-width: 420px; }
+.intro { max-width: 430px; margin-bottom: 30px; }
+.botao { display: inline-block; background: #d5e79c; color: #182015; padding: 12px 20px; border: 1px solid #d5e79c; border-radius: 5px; font-weight: bold; }
+.botao:hover { background: #f0f6cf; }
+.foto { margin: 0; }
+.foto img { width: 100%; height: 460px; object-fit: cover; object-position: center 35%; border-radius: 8px; display: block; }
+.foto figcaption { color: #c4c9bf; font-size: 12px; margin-top: 10px; }
+.faixa { background: #202a22; border-top: 1px solid #394139; border-bottom: 1px solid #394139; }
+.duas-colunas { display: grid; grid-template-columns: 1fr 1.2fr; gap: 50px; padding: 65px 0; }
+.tecnologias { display: flex; flex-wrap: wrap; gap: 8px; }
+.tecnologias span { border: 1px solid #53604c; padding: 5px 12px; border-radius: 4px; font-size: 14px; }
+.secao { padding: 65px 0; }
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 25px 0; }
+.filtro { color: #f2f0e6; border: 1px solid #53604c; background: transparent; padding: 7px 16px; border-radius: 5px; }
+.filtro.ativo { background: #d5e79c; color: #151b17; }
+.grade { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.projeto { border: 1px solid #394139; border-radius: 8px; overflow: hidden; background: #1b231d; }
+.projeto[hidden] { display: none; }
+.capa { min-height: 205px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
+.capa span, .capa small { font-size: 12px; }
+.capa strong { font-size: 38px; line-height: 1.05; letter-spacing: -1px; }
+.culinaria { background: #864d2f; color: #fff1c9; }
+.recanto { background: #344d68; color: #fff0c4; }
+.codigo { background: #394b31; color: #e1efad; }
+.codigo.dois { background: #383b42; color: #d9e4ed; }
+.descricao { padding: 22px; }
+.descricao h3 { margin: 0; }
+.descricao a { color: #d5e79c; font-weight: bold; }
+.descricao a:hover { text-decoration: underline; }
+.hobbies { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 30px; }
+.hobbies article { border-top: 1px solid #607154; padding-top: 20px; }
+.hobbies span { color: #d5e79c; font-size: 12px; letter-spacing: 1px; }
+.contato { text-align: center; }
+.secundario { background: transparent; color: #d5e79c; }
+.secundario:hover { color: #151b17; }
+footer { border-top: 1px solid #394139; }
+.rodape { display: flex; justify-content: space-between; align-items: center; font-size: 13px; padding: 15px 0; }
+@media (max-width: 700px) {
+    .menu { flex-wrap: wrap; }
+    #botao-menu { display: block; background: transparent; color: #f2f0e6; border: 1px solid #53604c; border-radius: 5px; padding: 6px 12px; }
+    #links { display: none; flex-direction: column; width: 100%; gap: 12px; padding-top: 18px; }
+    #links.aberto { display: flex; }
+    .inicio, .duas-colunas, .grade, .hobbies { grid-template-columns: 1fr; gap: 25px; }
+    .inicio, .duas-colunas, .secao { padding: 40px 0; }
+    h1 { letter-spacing: -3px; }
+    .foto img { height: auto; max-height: 480px; object-fit: cover; }
+    .rodape { flex-direction: column; text-align: center; }
+}
+
+.hobbies img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 8px; margin-bottom: 18px; }
+@media (max-width: 700px) {
+    .hobbies img { max-height: 480px; object-fit: contain; background: #151b17; }
+}
